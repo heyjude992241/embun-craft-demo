@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ms">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#eaf1d5" />
+    <meta
+      name="description"
+      content="Embun — sebuah pengalaman taman bunga 2D yang tenang dan interaktif."
+    />
+    <title>Embun — Mekar Perlahan</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell" id="laman">
+      <div class="sky" aria-hidden="true">
+        <span class="sun"></span>
+        <span class="cloud cloud-one"></span>
+        <span class="cloud cloud-two"></span>
+        <span class="bird bird-one"></span>
+        <span class="bird bird-two"></span>
+      </div>
+
+      <header class="site-header">
+        <a class="brand" href="#laman" aria-label="Embun, kembali ke halaman utama">
+          <span class="brand-flower" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i>
+          </span>
+          <span class="brand-name">embun.</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Navigasi utama">
+          <a class="active" href="#laman">Taman</a>
+          <a href="#cerita">Cerita</a>
+          <a href="#kuntum">Kuntum</a>
+        </nav>
+
+        <button class="sound-toggle" id="windButton" type="button" aria-pressed="false">
+          <span class="wind-lines" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>Tiup angin</span>
+        </button>
+      </header>
+
+      <main>
+        <section class="hero" id="cerita">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> Pagi yang lembut</p>
+            <h1>Mekar<br /><em>perlahan.</em></h1>
+            <p class="hero-description">
+              Ada hari yang tidak perlu dikejar. Berhenti sebentar, dengar daun
+              berbisik, dan biar hati tumbuh mengikut rentak alam.
+            </p>
+
+            <div class="hero-actions">
+              <a class="primary-action" href="#kuntum">
+                Jelajah taman
+                <span aria-hidden="true">↘</span>
+              </a>
+              <p class="micro-note">
+                <span class="pointer-icon" aria-hidden="true"></span>
+                Gerakkan kursor<br />untuk merasa angin
+              </p>
+            </div>
+          </div>
+
+          <aside class="flower-note" aria-label="Catatan bunga pilihan">
+            <span class="note-number">01</span>
+            <div>
+              <strong>Kosmos Jingga</strong>
+              <p>Berani tumbuh, lembut menyapa.</p>
+            </div>
+          </aside>
+        </section>
+
+        <section class="garden" id="kuntum" aria-label="Taman bunga animasi">
+          <div class="hill hill-back"></div>
+          <div class="hill hill-front"></div>
+          <div class="garden-bed"></div>
+          <div class="flowers" id="flowers" aria-hidden="true"></div>
+          <div class="grass" id="grass" aria-hidden="true"></div>
+
+          <div class="featured-halo" aria-hidden="true">
+            <span>kuntum pilihan</span>
+          </div>
+
+          <div class="garden-caption">
+            <span class="caption-line"></span>
+            <p>di bawah cahaya<br />pagi yang pertama</p>
+          </div>
+
+          <a class="scroll-cue" href="#pesan">
+            <span>Turun</span>
+            <i aria-hidden="true"></i>
+          </a>
+        </section>
+
+        <section class="closing" id="pesan">
+          <p>Sebuah peringatan kecil dari taman</p>
+          <blockquote>“Yang indah tidak selalu perlu tergesa-gesa.”</blockquote>
+          <a href="#laman">Kembali ke pagi <span aria-hidden="true">↑</span></a>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <span>© 2026 Embun</span>
+        <span>Ditanam dengan rasa, di Malaysia.</span>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
