@@ -1,15 +1,27 @@
 <!doctype html>
-<html lang="ms">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#62b7e9" />
+    <meta name="theme-color" content="#55afe5" />
+    <meta name="robots" content="noindex, nofollow" />
     <meta
       name="description"
-      content="Embun — sebuah kebun bunga 2D di bawah langit pagi yang cerah."
+      content="Embun Craft — thoughtfully made pieces, quietly taking shape. Our new website is coming soon."
     />
-    <title>Embun — Pagi di Kebun</title>
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Embun Craft — Coming Soon" />
+    <meta
+      property="og:description"
+      content="Thoughtfully made pieces, quietly taking shape. Embun Craft is coming soon."
+    />
+    <meta property="og:url" content="https://heyjude992241.github.io/embun-craft-demo/" />
+    <meta name="twitter:card" content="summary" />
+
+    <title>Embun Craft — Coming Soon</title>
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="polish.css" />
   </head>
   <body>
     <main>
@@ -23,17 +35,31 @@
         </div>
 
         <header class="site-header">
-          <a class="brand" href="#top" aria-label="Embun, halaman utama">
+          <a class="brand" href="#top" aria-label="Embun Craft, home">
             <span class="brand-mark" aria-hidden="true">e</span>
             <span>embun</span>
-          </a>                    
+          </a>
+          <p class="header-status">Quietly taking shape</p>
         </header>
 
         <div class="hero-copy" id="top">
-          <h1 id="pageTitle">Embun Craft<br /><em>Coming soon</em></h1>         
+          <p class="hero-kicker">Thoughtfully made · with care</p>
+          <h1 id="pageTitle">Embun Craft<br /><em>Coming soon.</em></h1>
+
+          <div class="hero-subcopy">
+            <p>
+              A little something is blooming. We’re crafting a new home for Embun,
+              made to feel as considered as the pieces we create.
+            </p>
+            <span class="launch-note">New website in the making</span>
+          </div>
         </div>
 
-        <div class="garden" role="img" aria-label="Ilustrasi pelbagai bunga yang bergerak ditiup angin">
+        <div
+          class="garden"
+          role="img"
+          aria-label="An animated garden of flowers moving gently in the breeze"
+        >
           <div class="far-field" aria-hidden="true"></div>
           <div class="near-field" aria-hidden="true"></div>
           <div class="flowers" id="flowers" aria-hidden="true"></div>
@@ -43,10 +69,12 @@
             <i class="butterfly-body"></i>
             <i class="butterfly-wing wing-right"><span></span></i>
           </div>
-        </div>     
+          <p class="garden-hint" aria-hidden="true">Touch the garden</p>
+        </div>
       </section>
     </main>
 
     <script src="script.js"></script>
+    <script src="polish.js"></script>
   </body>
 </html>
